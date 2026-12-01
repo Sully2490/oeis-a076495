@@ -1,0 +1,38 @@
+START 2026-11-30 22:50:14 EST N_CPU=2 work-20261029 commit=0fbef16b ver=20261029
+cmd: bash run_sage_20261029.sh run_c_20261029.sage 898 20 1 12
+WARNING: setting SAGE_NUM_THREADS = 2.
+sigma_linear_eq.sage ver. 20261029
+	Sage ver. 10.7
+WARNING: using GAP engine for modular roots
+Seeds: 1
+RUNK c=898 U=10^20 k=1 nsol=0 sols=[] t=0.1s
+Seeds: 1
+Solutions for (16777215, 16777216, 898, 8388608, 3, {}): [140729946996736]
+Solutions for (268435455, 268435456, 898, 134217728, 3, {}): [36028676357226496]
+Solutions for (68719476735, 68719476736, 898, 34359738368, 3, {}): [2361183210545417814016]
+Solutions for (281474976710655, 281474976710656, 898, 140737488355328, 3, {}): [39614081257005645794740535296]
+Solutions for (18446744073709551615, 18446744073709551616, 898, 9223372036854775808, 3, {}): [170141183460469223439875842583440654336]
+Some large solutions: [2361183210545417814016, 39614081257005645794740535296, 170141183460469223439875842583440654336]
+RUNK c=898 U=10^20 k=2 nsol=2 sols=[140729946996736, 36028676357226496] t=100.6s
+Seeds: 1
+RUNK c=898 U=10^20 k=3 nsol=0 sols=[] t=6.5s
+Seeds: 1
+RUNK c=898 U=10^20 k=4 nsol=0 sols=[] t=4.5s
+Seeds: 1
+RUNK c=898 U=10^20 k=5 nsol=0 sols=[] t=0.6s
+Seeds: 1
+RUNK c=898 U=10^20 k=6 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=898 U=10^20 k=7 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=898 U=10^20 k=8 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=898 U=10^20 k=9 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=898 U=10^20 k=10 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=898 U=10^20 k=11 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=898 U=10^20 k=12 nsol=0 sols=[] t=0.0s
+RUNDONE c=898 U=10^20 k=1..12 residue_solutions=[140729946996736, 36028676357226496] min=140729946996736
+END 2026-11-30 22:52:10 EST rc=0
