@@ -99,3 +99,7 @@ Notes:
 ## 4. Files and checksums
 `data/b076495.txt` is the OEIS b-file for A076495 by Donovan Johnson. It is taken from oeis.org under the OEIS End-User License (CC BY-SA 4.0) and is used by `verify.sh`.
 `SHA256SUMS` covers every tracked file. Check it with `sha256sum -c SHA256SUMS`.
+
+---
+
+*Jesus Christ is King.*
