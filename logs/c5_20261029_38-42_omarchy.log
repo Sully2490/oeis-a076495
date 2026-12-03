@@ -1,0 +1,73 @@
+WARNING: setting SAGE_NUM_THREADS = 24.
+sigma_linear_eq.sage ver. 20261029
+	Sage ver. 10.7
+WARNING: using GAP engine for modular roots
+Seeds: 1
+RUNK c=5 U=10^38 k=1 nsol=0 sols=[] t=0.1s
+Seeds: 1
+RUNK c=5 U=10^38 k=2 nsol=0 sols=[] t=121.7s
+Seeds: 1
+RUNK c=5 U=10^38 k=3 nsol=0 sols=[] t=4665.5s
+Seeds: 1
+RUNK c=5 U=10^38 k=4 nsol=0 sols=[] t=0.2s
+Seeds: 1
+RUNK c=5 U=10^38 k=5 nsol=0 sols=[] t=0.1s
+Seeds: 1
+RUNK c=5 U=10^38 k=6 nsol=0 sols=[] t=0.1s
+Seeds: 1
+RUNK c=5 U=10^38 k=7 nsol=0 sols=[] t=0.1s
+Seeds: 0
+RUNK c=5 U=10^38 k=8 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^38 k=9 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^38 k=10 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^38 k=11 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^38 k=12 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^38 k=13 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^38 k=14 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^38 k=15 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^38 k=16 nsol=0 sols=[] t=0.0s
+RUNDONE c=5 U=10^38 k=1..16 residue_solutions=[] min=None
+Seeds: 1
+RUNK c=5 U=10^40 k=1 nsol=0 sols=[] t=0.1s
+Seeds: 1
+RUNK c=5 U=10^40 k=2 nsol=0 sols=[] t=220.9s
+Seeds: 1
+RUNK c=5 U=10^40 k=3 nsol=0 sols=[] t=35043.0s
+Seeds: 1
+RUNK c=5 U=10^40 k=4 nsol=0 sols=[] t=0.2s
+Seeds: 1
+RUNK c=5 U=10^40 k=5 nsol=0 sols=[] t=0.1s
+Seeds: 1
+RUNK c=5 U=10^40 k=6 nsol=0 sols=[] t=0.1s
+Seeds: 1
+RUNK c=5 U=10^40 k=7 nsol=0 sols=[] t=0.1s
+Seeds: 1
+RUNK c=5 U=10^40 k=8 nsol=0 sols=[] t=0.1s
+Seeds: 0
+RUNK c=5 U=10^40 k=9 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^40 k=10 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^40 k=11 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^40 k=12 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^40 k=13 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^40 k=14 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^40 k=15 nsol=0 sols=[] t=0.0s
+Seeds: 0
+RUNK c=5 U=10^40 k=16 nsol=0 sols=[] t=0.0s
+RUNDONE c=5 U=10^40 k=1..16 residue_solutions=[] min=None
+Seeds: 1
+RUNK c=5 U=10^42 k=1 nsol=0 sols=[] t=0.1s
+Seeds: 1
