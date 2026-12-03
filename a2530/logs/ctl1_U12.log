@@ -1,0 +1,17 @@
+START 2026-12-03 04:39:25 EST shard=ctl1 UEXP=12 KMAX=8 UFULL= N_CPU=2 cs=2514,2517,2498,2406,2410,2446,2094,1002,530,898
+WARNING: setting SAGE_NUM_THREADS = 2.
+sigma_linear_eq.sage ver. 20261029
+	Sage ver. 10.7
+WARNING: using GAP engine for modular roots
+EXT c=2514 U=10^12 KMAX=8 min=524055 nsol=3 sols=[524055, 250161984, 495665152] spurious=0 family=- t=4.11s
+EXT c=2517 U=10^12 KMAX=8 min=4155 nsol=39 sols=[4155, 32539, 106339, 192523, 303403] spurious=0 family=- t=1.90s
+EXT c=2498 U=10^12 KMAX=8 min=3270656 nsol=5 sols=[3270656, 23318528, 495927296, 136783855616, 548445618176] spurious=0 family=- t=5.40s
+EXT c=2406 U=10^12 KMAX=8 min=136807972864 nsol=1 sols=[136807972864] spurious=0 family=- t=6.30s
+EXT c=2410 U=10^12 KMAX=8 min=34043723776 nsol=1 sols=[34043723776] spurious=0 family=- t=5.63s
+EXT c=2446 U=10^12 KMAX=8 min=34039005184 nsol=1 sols=[34039005184] spurious=0 family=- t=2.99s
+EXT c=2094 U=10^12 KMAX=8 min=1165610985 nsol=1 sols=[1165610985] spurious=0 family=- t=4.12s
+EXT c=1002 U=10^12 KMAX=8 min=8524201984 nsol=1 sols=[8524201984] spurious=0 family=- t=6.94s
+EXT c=530 U=10^12 KMAX=8 min=528171008 nsol=1 sols=[528171008] spurious=0 family=- t=5.14s
+UNRES c=898 U=10^12 KMAX=8 nsol=0 spurious=0 family=- t=3.63s
+EXTDONE U=10^12 KMAX=8 n=10 resolved=9 unresolved=1
+END 2026-12-03 04:41:34 EST rc=0

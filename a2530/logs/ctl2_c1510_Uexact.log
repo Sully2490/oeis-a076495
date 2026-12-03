@@ -1,0 +1,8 @@
+START 2026-12-03 04:41:44 EST shard=ctl2_c1510_exact UEXP=21 KMAX=12 UFULL=147573939610285244416 N_CPU=1 cs=1510
+WARNING: setting SAGE_NUM_THREADS = 1.
+sigma_linear_eq.sage ver. 20261029
+	Sage ver. 10.7
+WARNING: using GAP engine for modular roots
+EXT c=1510 U=10^21 KMAX=12 min=147573939610285244416 nsol=1 sols=[147573939610285244416] spurious=0 family=- t=1034.58s
+EXTDONE U=10^21 KMAX=12 n=1 resolved=1 unresolved=0
+END 2026-12-03 04:59:35 EST rc=0

@@ -1,0 +1,6 @@
+warning: mathlib: repository '/workspace/math-research/lean-A076495/.lake/packages/mathlib' has local changes
+'A076495_2530_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+real	0m35.092s
+user	0m11.114s
+sys	0m3.175s
