@@ -13,7 +13,7 @@ be extended past n = 2517.
 only). Minimality for x ≤ X was obtained with Max Alekseyev's unmodified
 `sigma_linear_eq.sage` ver. 20261029 (arXiv:2601.17832); an independent C sieve
 (`seg_sigma.c`) found no solution with x ≤ 10^10. Full details, calibration
-logs, and the draft OEIS comment are in `REPORT.md` and `DRAFT_OEIS_COMMENT.md`.
+logs, and notes are in `REPORT.md`.
 
 Check this subtree with `sha256sum -c SHA256SUMS` from `a2530/`, or check the
 whole repository with `sha256sum -c SHA256SUMS` from the repository root.

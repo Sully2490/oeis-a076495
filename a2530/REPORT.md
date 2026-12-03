@@ -13,7 +13,7 @@ Tags: [PROVED] exact arithmetic/Lean; [TESTED] computed here; [LOG] taken from a
 * [TESTED][LOG] Exhaustive run `sigma(x) = k·x + 2530`, k = 1..12, x ≤ U = X exactly: output `EXT c=2530 U=10^21 KMAX=12 min=147573930848551960576 nsol=1 sols=[147573930848551960576] spurious=0 family=-`, `EXTDONE n=1 resolved=1 unresolved=0`, rc = 0, no family WARNING, no UNKNOWNWARN. So no x < X has sigma(x) mod x = 2530 [ASSUMED: correctness of the solver]. (k ≤ 7 would suffice by Robin's bound; 12 run.) Inclusive bound confirmed: X itself was returned.
 * [TESTED] Independent second method: segmented sigma sieve (`seg_sigma.c`, no Sage/PARI) over all x ≤ 10^10: **no hit for residue 2530 (and none for 2518)**; 18/18 first hits for residues 2500..2517 equal the live b-file. A separate linear sieve covered x ≤ 2·10^8 (same conclusion). Above 10^10 the claim rests on the Alekseyev software only (as for a(898)).
 * An earlier mis-copied decimal 147573930773156593664 is wrong; the correct product is 147573930848551960576 [PROVED].
-* Publishable form: **%C comment only** (the b-file cannot be extended past 2517 while a(2518) ≤ 1.0142·10^31 is unresolved). Draft text: `DRAFT_OEIS_COMMENT.md`.
+* Publishable form: **%C comment only** (the b-file cannot be extended past 2517 while a(2518) ≤ 1.0142·10^31 is unresolved).
 
 ## What was done
 1. Source-pack integrity was checked (`sha256sum -c` exit 0) before any compute [TESTED].
@@ -33,7 +33,7 @@ Tags: [PROVED] exact arithmetic/Lean; [TESTED] computed here; [LOG] taken from a
 7. Hash check — **PASS**: `a2530/SHA256SUMS` and the repository-root `SHA256SUMS` were written after the last edit of this subtree; both `sha256sum -c` checks exit 0.
 
 ## Open items
-* Submit the `%C` comment in `DRAFT_OEIS_COMMENT.md` only after drafts #44–#47 are approved (or fold it in only with an explicit decision to do so). Consider telling Jeff Sponaugle first, since his b-file stops at 2517.
+* Submit a `%C` comment only after any pending OEIS revisions are approved (or fold it in only with an explicit decision to do so). Consider telling Jeff Sponaugle first, since his b-file stops at 2517.
 * Other unresolved residues with known family upper bounds can use the same pipeline; a(2518) (≤ 1.0142·10^31) remains out of reach by the same method.
 
 ## Ratchet

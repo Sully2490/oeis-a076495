@@ -81,13 +81,13 @@ The logs in `logs/` are copied verbatim:
 |---|---|---|
 | `logs/c898_20261029.log` | c = 898, U = 10^20, k = 1..12: least solution with σ(n) mod n = 898 is **140729946996736** (next: 36028676357226496) | `6606173d36f3a0098bd49328818f77b72cb5ac266b39e5213cd488fa8492da69` |
 | `logs/c5_20261029_32-36.log` | c = 5, U = 10^32, 10^34, 10^36, k = 1..16: **no solutions**, so a(5) > 10^36 if it exists | `d126d1d12f480fea10ad3dc5d99b9ba5c7f5de4df6749511df2f591445604247` |
-| `logs/c5_20261029_38-42_omarchy.log` | c = 5, U = 10^38 and 10^40, k = 1..16: **no solutions**, so a(5) > 10^40 if it exists (24 Sage threads, GAP engine; U = 10^40 timings: k = 1: 0.1s, k = 2: 220.9s, k = 3: 35043.0s, k = 4: 0.2s, k = 5..8: 0.1s, k = 9..16: 0.0s) | `d6867c1510ff420c14b253bdd1ab96546353c71ac3b682147618d278b43ea9f9` |
+| `logs/c5_20261029_38-42_workstation.log` | c = 5, U = 10^38 and 10^40, k = 1..16: **no solutions**, so a(5) > 10^40 if it exists (24 Sage threads, GAP engine; U = 10^40 timings: k = 1: 0.1s, k = 2: 220.9s, k = 3: 35043.0s, k = 4: 0.2s, k = 5..8: 0.1s, k = 9..16: 0.0s) | `d6867c1510ff420c14b253bdd1ab96546353c71ac3b682147618d278b43ea9f9` |
 | `logs/calib_all_20261029_997.log` | calibration: for each c in 2..1000 except 5 and 898, the least solution found up to the b-file value a(c) equals a(c); **997/997 OK** | `aacba043d3f3eb6256f066f5e290efc8ae48314a65a4f1f5f2db54ca34833154` |
 
 Notes:
 - **The k ranges are enough.** Robin (1984) proved that σ(n)/n < e^γ·log log n + 0.6483/log log n for n ≥ 3. This gives σ(n)/n < 9 for n ≤ 10^40, so k ≤ 8 covers every case.
 - **The 10^38 and 10^40 runs** used 24 Sage threads on a second machine; the earlier 10^32–10^36 and a(898) runs used 2 Sage threads on the first machine. Both used the GAP modular-root engine.
-- **No 10^42 bound is claimed.** The file `logs/c5_20261029_38-42_omarchy.log` also contains a partial U = 10^42 start (k = 1 finished with 0 solutions in 0.1s; k = 2 was stopped before completion). That search was not finished.
+- **No 10^42 bound is claimed.** The file `logs/c5_20261029_38-42_workstation.log` also contains a partial U = 10^42 start (k = 1 finished with 0 solutions in 0.1s; k = 2 was stopped before completion). That search was not finished.
 - **Three calibration residues need extra handling.** For c = 56, 360 and 992 the program reports an infinite family M·p instead of listing solutions. The calibration driver evaluates the least member of that family; these are the `FAMILY` lines in the log.
 - **One Sage fix was needed.** A small wrapper patched one Cython setting inside the running process so the program's built-in Cython code compiles under Sage 10.7 / Cython 3.3.2. The program file itself was not changed, as its sha256 is recorded in the logs.
 - **This is a computation, not a proof.** Each bound comes from a run on a single machine. The program's probable-prime tests are trusted, not proved.
